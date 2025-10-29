@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Gaya global */
+body {
+  @apply bg-gradient-to-br from-indigo-100 via-blue-50 to-pink-100 text-gray-900 font-sans min-h-screen;
+}
